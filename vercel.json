@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://repair-instead-of-replace.onrender.com/api/:path*" }
+  ]
+}
